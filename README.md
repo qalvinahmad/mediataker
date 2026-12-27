@@ -1,0 +1,32 @@
+<p align="center"><img src="assets/icon.png" width="96" height="96" alt="Mediataker icon"></p>
+<h1 align="center">Mediataker</h1>
+<p align="center">A shared page between doctor and patient.</p>
+
+<p align="center"><img src="assets/screen-1.png" width="820" alt="Patient home"></p>
+
+> A trial with sample data. People, places and medicines are fictional, and it does not replace medical care.
+
+## Features
+
+- Prepare complaints before the visit
+- Visit summaries in plain language
+- Ask about the exact sentence that is unclear
+- Patients control who can see their data
+
+## Screens
+
+<p align="center">
+<img src="assets/screen-2.png" width="410" alt="Doctor view">
+</p>
+
+<p align="center">
+<img src="assets/screen-3.png" width="250" alt="Patient home on a phone">
+</p>
+
+## Stack
+
+Expo, React Native, TypeScript.
+
+## Source
+
+The code is in a private repository.
