@@ -20,7 +20,10 @@ Mediataker is a shared page between doctor and patient. Patients prepare complai
 - Prepare complaints before the visit
 - Visit summaries in plain language
 - Ask about the exact sentence that is unclear
-- Patients control who can see their data
+- Patients control who can see their data, with a history of every opening
+- Find a doctor and take a free time
+- A day board for the doctor, with what each patient prepared
+- Three text sizes, English and Indonesian
 
 ## Platforms and technology
 

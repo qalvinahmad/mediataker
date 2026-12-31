@@ -2,7 +2,7 @@
 <h1 align="center">Mediataker</h1>
 <p align="center">A shared page between doctor and patient.</p>
 
-<p align="center"><img src="assets/screen-1.png" width="820" alt="Patient home"></p>
+<p align="center"><img src="assets/screen-1.png" width="820" alt="Landing page"></p>
 
 > A trial with sample data. People, places and medicines are fictional, and it does not replace medical care.
 
@@ -13,12 +13,15 @@
 - Prepare complaints before the visit
 - Visit summaries in plain language
 - Ask about the exact sentence that is unclear
-- Patients control who can see their data
+- Patients control who can see their data, with a history of every opening
+- Find a doctor and take a free time
+- A day board for the doctor, with what each patient prepared
+- Three text sizes, English and Indonesian
 
 ## Screens
 
 <p align="center">
-<img src="assets/screen-2.png" width="410" alt="Doctor view">
+<img src="assets/screen-2.png" width="410" alt="Doctor board, visits by day">
 </p>
 
 <p align="center">
