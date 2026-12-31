@@ -6,6 +6,8 @@
 
 > A trial with sample data. People, places and medicines are fictional, and it does not replace medical care.
 
+**[Live demo](https://mediataker.vercel.app)**
+
 ## Features
 
 - Prepare complaints before the visit
